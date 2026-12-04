@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T12:22:16.908935+00:00",
+  "updated_at": "2026-12-04T08:05:48.006287+00:00",
   "items": [
     {
       "id": "dax",
       "name": "DAX",
       "symbol": "^GDAXI",
-      "price": 25761.33,
-      "display": "25.761,33",
-      "change_pct": 2.1646,
+      "price": 25812.68,
+      "display": "25.812,68",
+      "change_pct": 1.46,
       "currency": "EUR",
       "source": "Yahoo Finance"
     },
@@ -15,9 +15,9 @@
       "id": "btc",
       "name": "Bitcoin",
       "symbol": "BTC-EUR",
-      "price": 47967.43,
-      "display": "47.967 €",
-      "change_pct": -12.538,
+      "price": 46757.99,
+      "display": "46.758 €",
+      "change_pct": -14.5279,
       "currency": "EUR",
       "source": "Yahoo Finance"
     },
@@ -25,9 +25,9 @@
       "id": "schaeffler",
       "name": "Schaeffler",
       "symbol": "SHA0.DE",
-      "price": 5.32,
-      "display": "5,32 €",
-      "change_pct": 1.3333,
+      "price": 5.4,
+      "display": "5,40 €",
+      "change_pct": 3.6468,
       "currency": "EUR",
       "source": "Yahoo Finance"
     },
@@ -35,9 +35,9 @@
       "id": "gold",
       "name": "Gold",
       "symbol": "GC=F / EURUSD=X",
-      "price": 3465.835642,
-      "display": "3.465,84 €/oz",
-      "change_pct": 3.7349,
+      "price": 3382.600648,
+      "display": "3.382,60 €/oz",
+      "change_pct": 0.8838,
       "currency": "EUR",
       "source": "Yahoo Finance"
     }
