@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T04:43:48.300875+00:00",
+  "updated_at": "2026-12-05T13:49:00.767496+00:00",
   "items": [
     {
       "id": "dax",
@@ -15,9 +15,9 @@
       "id": "btc",
       "name": "Bitcoin",
       "symbol": "BTC-EUR",
-      "price": 41309.48,
-      "display": "41.309 €",
-      "change_pct": -24.7716,
+      "price": 38995.03,
+      "display": "38.995 €",
+      "change_pct": -28.9864,
       "currency": "EUR",
       "source": "Yahoo Finance"
     },
