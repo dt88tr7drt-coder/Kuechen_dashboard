@@ -1,7 +1,13 @@
 {
-  "updated_at": "2026-12-25T17:21:09.337351+00:00",
+  "updated_at": "2026-12-25T22:08:32.878998+00:00",
   "source_page": "https://www.infranken.de/lk/bamberg/",
   "items": [
+    {
+      "title": "Bamberg: Hier kann man an den Feiertagen einkaufen",
+      "link": "https://www.fraenkischertag.de/lokales/bamberg/wirtschaft/bamberg-einkaufen-an-feiertagen-247-art-479813?utm_source=infranken&utm_medium=teaser&utm_campaign=bamberg",
+      "source": "Fränkischer Tag",
+      "time": ""
+    },
     {
       "title": "Prozess nach wilder Roller-Flucht durch Bamberg",
       "link": "https://www.fraenkischertag.de/lokales/bamberg/blaulicht/verfolgungsjagd-eines-drogendealers-auf-dem-roller-art-612531?utm_source=infranken&utm_medium=teaser&utm_campaign=bamberg",
@@ -15,20 +21,14 @@
       "time": ""
     },
     {
-      "title": "Brutale Prügelattacke in Bamberg: Kassiererin verhindert Schlimmeres",
-      "link": "https://www.fraenkischertag.de/lokales/bamberg/blaulicht/pruegelattacke-getraenkemarkt-bamberg-prozess-gestartet-art-610261?utm_source=infranken&utm_medium=teaser&utm_campaign=bamberg",
-      "source": "Fränkischer Tag",
-      "time": ""
-    },
-    {
-      "title": "Mädchen (15) aus Bamberg vermisst: Polizei wendet sich an Bevölkerung",
-      "link": "https://www.infranken.de/lk/bamberg/blaulicht/maedchen-15-aus-bamberg-vermisst-polizei-wendet-sich-an-bevoelkerung-art-6420956",
+      "title": "\"Deutlich schwarze Rauchsäule\" über Bamberg – Feuerwehreinsatz im Haingebiet",
+      "link": "https://www.infranken.de/lk/bamberg/blaulicht/schwarze-rauchsaule-ueber-bamberg-feuerwehr-einsatz-wohngebiet-polizei-art-6420991",
       "source": "inFranken · Bamberg",
       "time": ""
     },
     {
-      "title": "Radfahrerin in Bamberg angefahren: Dieses Detail könnte den flüchtigen SUV entlarven",
-      "link": "https://www.infranken.de/lk/bamberg/blaulicht/unfallflucht-in-bamberg-auto-erfasst-radfahrerin-und-faehrt-weiter-art-6420921",
+      "title": "Suchaktion nach vermisstem Mädchen aus Bamberg beendet – Polizei mit Neuigkeiten",
+      "link": "https://www.infranken.de/lk/bamberg/blaulicht/suchaktion-nach-vermisstem-maedchen-aus-bamberg-polizei-landkreis-eltern-art-6420956",
       "source": "inFranken · Bamberg",
       "time": ""
     }
