@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:02:43.784956+00:00",
+  "updated_at": "2026-12-26T01:07:36.762449+00:00",
   "items": [
     {
       "id": "dax",
@@ -15,9 +15,9 @@
       "id": "btc",
       "name": "Bitcoin",
       "symbol": "BTC-EUR",
-      "price": 46244.98,
-      "display": "46.245 €",
-      "change_pct": 10.0408,
+      "price": 46592.18,
+      "display": "46.592 €",
+      "change_pct": 3.9224,
       "currency": "EUR",
       "source": "Yahoo Finance"
     },
@@ -35,9 +35,9 @@
       "id": "gold",
       "name": "Gold",
       "symbol": "GC=F / EURUSD=X",
-      "price": 3403.04218,
-      "display": "3.403,04 €/oz",
-      "change_pct": -0.0305,
+      "price": 3406.85725,
+      "display": "3.406,86 €/oz",
+      "change_pct": 0.0815,
       "currency": "EUR",
       "source": "Yahoo Finance"
     }
